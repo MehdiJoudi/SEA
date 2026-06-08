@@ -1,0 +1,14 @@
+# Ignore Python cache and virtual environments
+venv/
+*.pyc
+__pycache__/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore temporary and output files
+temp_frames/
+output_videos/
+input_videos/
+*.log

@@ -1,0 +1,5 @@
+{
+    "num_processes": 4,
+    "num_threads_per_process": 1,
+    "filter_type": "extreme"
+}
